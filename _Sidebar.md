@@ -1,15 +1,23 @@
-**Forever Goblin Mailer**
+**[Forever Goblin Mailer](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Home)**
 
-[Download the install ZIP](https://github.com/LML-Studio/ForeverGoblinMailer/releases/download/v2.0.0-preview.2/ForeverGoblinMailer.zip)
+**[↓ Download the addon ZIP](https://github.com/LML-Studio/ForeverGoblinMailer/releases/download/v2.0.0-preview.2/ForeverGoblinMailer.zip)**
 
-- [Visual mail desk](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Visual-mail-desk)
-- [Home](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Home)
+**At the mailbox**
+
 - [Install and first use](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Install-and-first-use)
+- [Visual mail desk](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Visual-mail-desk)
 - [Preferences and troubleshooting](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Preferences-and-troubleshooting)
+- [Interactive desk tour](https://lml-studio.github.io/ForeverGoblinMailer/#desk-tour)
+
+**Engineering and support**
+
 - [How the addon works](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/How-the-addon-works)
-- [Release integrity](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Release-integrity)
-- [Testing and roadmap](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Testing-and-roadmap)
+- [Verify your download](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Release-integrity)
+- [Preview 2 verification](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Release-preview-2-checks)
+- [Known issues and scoring](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Testing-and-roadmap)
+- [Report a bug](https://github.com/LML-Studio/ForeverGoblinMailer/issues/new?template=bug-report.yml)
 
-[Preview 1 verification and screenshots](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Release-v2-preview-checks)
+**Release archive**
 
-[Historical v1.1.0 checks](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Release-v1.1.0-checks)
+- [Preview 1 verification](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Release-v2-preview-checks)
+- [Original v1.1.0 subject fix](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Release-v1.1.0-checks)

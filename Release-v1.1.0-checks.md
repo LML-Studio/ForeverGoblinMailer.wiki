@@ -12,7 +12,7 @@ The [release tag](https://github.com/LML-Studio/ForeverGoblinMailer/releases/tag
 
 ### Where players find the download
 
-These screenshots show the public [front page](https://tldube.github.io/ForeverMailFix/). At the tested 1280 × 720 desktop and 390 × 844 phone viewport sizes, the primary download was visible without scrolling. Neither layout overflowed horizontally.
+These screenshots record the v1.1.0 download page. The [tagged page source](https://github.com/LML-Studio/ForeverGoblinMailer/blob/v1.1.0/docs/index.html) preserves that historical layout. At the tested 1280 × 720 desktop and 390 × 844 phone viewport sizes, the primary download was visible without scrolling. Neither layout overflowed horizontally.
 
 <img src="https://raw.githubusercontent.com/wiki/LML-Studio/ForeverGoblinMailer/assets/landing-desktop.jpg" width="760" alt="Desktop front page with the download button in the first screen">
 
