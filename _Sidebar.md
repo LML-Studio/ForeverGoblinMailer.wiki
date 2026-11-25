@@ -9,4 +9,6 @@
 - [Release integrity](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Release-integrity)
 - [Testing and roadmap](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Testing-and-roadmap)
 
+[Preview 1 verification and screenshots](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Release-v2-preview-checks)
+
 [Historical v1.1.0 checks](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Release-v1.1.0-checks)
