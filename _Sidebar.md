@@ -1,6 +1,6 @@
 **[Forever Goblin Mailer](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Home)**
 
-**[↓ Download the addon ZIP](https://github.com/LML-Studio/ForeverGoblinMailer/releases/download/v2.0.0-preview.3/ForeverGoblinMailer.zip)**
+**[↓ Download the addon ZIP](https://github.com/LML-Studio/ForeverGoblinMailer/releases/download/v2.0.0-preview.4/ForeverGoblinMailer.zip)**
 
 **At the mailbox**
 
@@ -13,12 +13,13 @@
 
 - [How the addon works](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/How-the-addon-works)
 - [Verify your download](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Release-integrity)
-- [Preview 3 verification](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Release-preview-3-checks)
+- [Preview 4 verification](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Release-preview-4-checks)
 - [Known issues and scoring](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Testing-and-roadmap)
 - [Report a bug](https://github.com/LML-Studio/ForeverGoblinMailer/issues/new?template=bug-report.yml)
 
 **Release archive**
 
+- [Preview 3 verification](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Release-preview-3-checks)
 - [Preview 2 verification](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Release-preview-2-checks)
 - [Preview 1 verification](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Release-v2-preview-checks)
 - [Original v1.1.0 subject fix](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Release-v1.1.0-checks)
