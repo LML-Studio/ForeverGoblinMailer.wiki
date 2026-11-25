@@ -1,1 +1,1 @@
-Developed by **Mini II - Forever - PvE** · [Releases](https://github.com/TLDUBE/ForeverMailFix/releases) · [Report an issue](https://github.com/TLDUBE/ForeverMailFix/issues/new)
+**Forever Goblin Mailer** · Mini II - Forever - PvE · [Release](https://github.com/LML-Studio/ForeverGoblinMailer/releases/tag/v2.0.0-preview.1) · [Support](https://github.com/LML-Studio/ForeverGoblinMailer/issues)
