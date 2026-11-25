@@ -1,7 +1,8 @@
 **Forever Goblin Mailer**
 
-[Download the install ZIP](https://github.com/LML-Studio/ForeverGoblinMailer/releases/download/v2.0.0-preview.1/ForeverGoblinMailer.zip)
+[Download the install ZIP](https://github.com/LML-Studio/ForeverGoblinMailer/releases/download/v2.0.0-preview.2/ForeverGoblinMailer.zip)
 
+- [Visual mail desk](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Visual-mail-desk)
 - [Home](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Home)
 - [Install and first use](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Install-and-first-use)
 - [Preferences and troubleshooting](https://github.com/LML-Studio/ForeverGoblinMailer/wiki/Preferences-and-troubleshooting)

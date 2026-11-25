@@ -1,1 +1,1 @@
-**Forever Goblin Mailer** · Mini II - Forever - PvE · [Release](https://github.com/LML-Studio/ForeverGoblinMailer/releases/tag/v2.0.0-preview.1) · [Support](https://github.com/LML-Studio/ForeverGoblinMailer/issues)
+**Forever Goblin Mailer** · Mini II - Forever - PvE · [Release](https://github.com/LML-Studio/ForeverGoblinMailer/releases/tag/v2.0.0-preview.2) · [Support](https://github.com/LML-Studio/ForeverGoblinMailer/issues)
